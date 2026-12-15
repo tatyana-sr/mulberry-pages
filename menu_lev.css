@@ -1,0 +1,88 @@
+.menu_lev * {
+  color: var(--bordovii);
+  font-size: 14px;
+}
+
+.menu_lev > div {
+    display: flex;
+    flex-direction: column;
+    padding-left: 15px;
+    margin-top: 20px;
+}
+
+.menu_lev a {
+    padding: 3px;
+}
+
+.menu_lev a:hover {
+    background: var(--bordovii);
+    color: var(--rozovii);
+    text-shadow: 1px 1px 4px var(--teni_a_hover);
+}
+
+/* ------------------------- */
+
+/* Стилизация заголовка списка */
+.menu_lev details summary {
+  cursor: pointer;
+  list-style: none;
+  /* Скрывает стандартный маркер */
+}
+
+.menu_lev summary:hover {
+    background: var(--bordovii);
+    color: var(--rozovii);
+    text-shadow: 1px 1px 4px var(--teni_a_hover);
+}
+
+/* Добавление кастомного маркера (стрелочки) */
+.menu_lev details summary::before {
+  /* .menu_lev details summary::after { */
+  /* content: '▶ '; */
+  content: '▸ ';
+  display: inline-block;
+  transition: transform 0.3s;
+}
+
+/* CSS details[open]: Стилизует список только тогда, когда он открыт.  */
+/* Поворот стрелочки при раскрытии */
+.menu_lev details[open] summary::before {
+  /* .menu_lev details[open] summary::after { */
+  transform: rotate(90deg);
+}
+
+/* Стилизация самого списка */
+.menu_lev details ul {
+  margin-left: -30px;
+  list-style-type: none;
+}
+
+.menu_lev details summary {
+  margin-left: -10px;
+    padding-bottom: 3px;
+}
+
+.menu_lev details {
+  /* margin-top: 5px; */
+  padding-bottom: 5px;
+}
+
+/* кнопки контакты */
+.kontakti_menu_lev a > img {
+    width: 30px;
+    border-radius: 7px;
+    margin-right: 10px;
+    box-shadow: 1px 1px 2px var(--teni_menu);
+}
+
+.kontakti_menu_lev a {
+    display: flex !important;
+    align-items: center;
+    margin-bottom: 7px;
+    padding: 5px;
+    margin-left: -10px;
+}
+
+.kontakti_menu_lev a:hover > img {
+    box-shadow: 1px 1px 2px var(--teni_menu_hover);
+}

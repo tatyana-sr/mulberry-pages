@@ -1,0 +1,96 @@
+:root {
+    /* --vk_b: url('vk2.png');
+    --vk_r: url('vk4.png'); */
+
+    /* --vk: url('vk3.png');
+    --tg: url('tg3.png');
+    --ml: url('ml3.png');
+    --mk: url('mk3.png'); */
+    --sv_tem: block;
+    --tem_tem: none;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        /* --vk_b: url('vk4.png');
+        --vk_r: url('vk2.png'); */
+        /* --vk: url('vk5.png');
+        --tg: url('tg5.png');
+        --ml: url('ml5.png');
+        --mk: url('mk5.png'); */
+            --sv_tem: none;
+    --tem_tem: block;
+    }
+}
+/* меню низ */
+.icon_sv_tem {
+    display: var(--sv_tem);
+        /* margin-bottom: 0; */
+
+}
+
+/* меню низ */
+.icon_tem_tem {
+    display: var(--tem_tem);
+    /* margin-bottom: 0; */
+
+}
+.icon_tem img {
+    width: 39px;
+    /* Ширина вашей картинки */
+    height: 39px;
+    display: inline-block;
+    margin-bottom: 0;
+    padding-bottom: 0;
+    background-size: cover;
+    transition: background-image 0.3s ease-in-out;
+    /* Плавный эффект */
+    border-radius: 10px;    
+    box-shadow: 1px 1px 4px var(--teni_menu);
+}
+.icon_ss {
+    width: 39px;
+    /* Ширина вашей картинки */
+    height: 39px;
+    display: inline-block;
+    
+    background-size: cover;
+    transition: background-image 0.3s ease-in-out;
+    /* Плавный эффект */
+    border-radius: 10px;    
+    /* box-shadow: 1px 1px 4px var(--teni3); */
+}
+.vk {
+background-image: var(--vk);
+}
+.tg {
+background-image: var(--tg);
+}
+.ml {
+background-image: var(--ml);
+}
+.mk {
+background-image: var(--mk);
+}
+
+.vk:hover {
+    text-shadow: 1px 1px 4px var(--teni2);
+    
+    /* background-image: var(--tg); */
+    /* background: rgba(0, 0, 0, 0.01); */
+    /* background-color: #11ffee00; */
+
+    /* Специальные словесные значения */
+    /* background-color: currentColor; */
+    /* background-color: transparent; */
+
+    /* Общие значения */
+    /* background-color: inherit; */
+    /* background-color: initial; */
+    /* background-color: unset; */
+}
+
+.prozr {
+  opacity: 0; /* Значение от 0 до 1 */
+}
+

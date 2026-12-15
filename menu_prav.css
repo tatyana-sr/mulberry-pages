@@ -1,0 +1,101 @@
+.prav_menu>div {
+    /* color: #7c3c3c; */
+    color: var(--bordovii);
+    /* border: 2px solid #7c3c3c; */
+    border: 2px solid var(--bordovii);
+    border-radius: 20px;
+    /* border-radius: 10%; */
+    font-size: 20px;
+    /* размер шрифта */
+    margin: 20px auto;
+    /* устанавливаем внешние отступы элемента (осуществляем центрирование) */
+
+    /* margin: 50px auto 20px; */
+    /* верхний 50, авто центрирование с боков, нижний отступ 20 */
+    padding: 10px;
+    /* min-height: 200px; */
+    min-height: 100px;
+    width: 80%;
+    /* ширина 30% от родительского элемента */
+    /* float: initial; */
+    position: static;
+    /* абсолютное позиционирование элементов */
+    text-align: center;
+    /* выравниваем текст по центру */
+    line-height: 50px;
+    /* высота строки (выравниваем по высоте)*/
+    /* background-color: #f8bbbb; */
+    background-color: var(--rozovii);
+    /* устанавливаем цвет заднего фона */
+    transition-duration: 2s, 4s, 6s;
+    /* продолжительность переходного эффекта (для каждого свойства своя) */
+    transition-property: background-color, border-color, color;
+    /* свойства, которые подлежат переходному эффекту */
+}
+
+.prav_menu>div:hover {
+    /* background-color: #7c3c3c;  */
+    /* устанавливаем цвет заднего фона при наведении*/
+    /* color: #f8bbbb;  */
+    /* устанавливаем цвет текста при наведении*/
+    /* border-color: #f8bbbb;  */
+    /* устанавливаем цвет границ элемента при наведении*/
+    background-color: var(--bordovii);
+    /* устанавливаем цвет заднего фона при наведении*/
+    color: var(--rozovii);
+    /* устанавливаем цвет текста при наведении*/
+    border-color: var(--rozovii);
+    /* устанавливаем цвет границ элемента при наведении*/
+}
+
+/* ------------------- */
+/* слайд контейнер */
+.slider-container {
+    position: relative;
+    /* width: 200px;  */
+    /* Размер вашего окна */
+    /* height: 300px; */
+    overflow: hidden;
+    /*содержимое обрезается при переполнении*/
+    /* -------- */
+    border: 2px solid var(--bordovii);
+    border-radius: 20px;
+    margin: 20px auto;
+    /* устанавливаем внешние отступы элемента (осуществляем центрирование) */
+    padding: 10px;
+    min-height: 250px;
+    /* min-height: 100%; */
+
+    /* height: 80%; */
+    width: 80%;
+    /* object-fit: cover; */
+}
+
+.slider-container>img {
+    width: 100%;
+    object-fit: cover; 
+    /* обект записывается обрезанием */
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+/* это относится со второго слайда в слайд кнтейнере. перенесено выше */
+/* .slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+} */
+
+.slider-container>img.active {
+    opacity: 1;
+}

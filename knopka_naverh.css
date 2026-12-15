@@ -1,0 +1,85 @@
+.btn-up {
+    position: fixed;   /* Фиксированная позиция */
+    background-color: var(--rozovii);
+    /* background-color: color-mix(in srgb, var(--rozovii), transparent 20%); */
+    color: var(--bordovii);
+    /* color: color-mix(in srgb, var(--bordovii), transparent 20%); */
+    padding: 3px;
+    border-radius: 50%;
+    /* text-decoration: none; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 1px 1px 4px var(--teni_menu);
+    /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3); */
+    transition: background-color 0.3s;
+}
+
+.btn-up:hover {
+        box-shadow: 1px 1px 6px var(--teni_menu);
+        color: var(--bordovii);
+}
+
+.btn-up img {
+    width: 39px;
+    border-radius: 50%;
+}
+
+@media (max-width: 767px) {
+    .btn-up {
+        bottom: 40px;
+        right: 12px;
+    }
+}
+
+@media (min-width: 768px) {
+    .btn-up {
+        bottom: 60px;
+        right: 17%;
+    }
+}
+
+/* -----------------------------2---------------------- */
+.btn-up2 {
+    position: fixed;   /* Фиксированная позиция */
+    /* background-color: var(--rozovii); */
+    background-color: color-mix(in srgb, var(--rozovii), transparent 50%);
+    /* color: var(--bordovii); */
+    color: color-mix(in srgb, var(--bordovii), transparent 50%);
+    padding: 0px 14px 5px;
+    border-radius: 50%;
+    /* text-decoration: none; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 1px 1px 4px var(--teni_menu);
+    /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3); */
+    transition: background-color 0.3s;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.btn-up2:hover {
+        box-shadow: 1px 1px 6px var(--teni_menu);
+        color: var(--bordovii);
+        background-color: var(--rozovii);
+}
+
+/* .btn-up2 img {
+    width: 39px;
+    border-radius: 50%;
+} */
+
+@media (max-width: 767px) {
+    .btn-up2 {
+        bottom: 40px;
+        right: 12px;
+    }
+}
+
+@media (min-width: 768px) {
+    .btn-up2 {
+        bottom: 60px;
+        right: 17%;
+    }
+}

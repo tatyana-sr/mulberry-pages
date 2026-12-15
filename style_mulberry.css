@@ -1,0 +1,468 @@
+/* цвета для светлой темы */
+:root {
+    --sv-rozov: #fff3f3;
+    --rozovii: #f8bbbb;
+    --bordovii: #7c3c3c;
+    /* --bordovii-rgb: 124, 60, 60; */
+    --sv-zel: #76b4a5;
+    --zel: #16640c;
+    --tem-zel: #0e4007;   
+
+    --teni: #76b4a5;
+    --teni2: #f8bbbb;;
+    --teni3: #000000;
+    
+    --teni_menu: #7c3c3c;
+    --teni_menu_hover: #050101;
+    --teni_a: #f8bbbb;
+    --teni_a_hover: #050101;
+
+    --text: #0c2c08;
+    /*цвет текста*/
+    --fon: #fafffd;
+    /* Основные цвет фона для светлой темы */
+    --tem_finger: url('/tem_finger.png');
+    --sv_finger: url('/sv_finger.png');
+
+}
+
+/*медиа запрос для темной темы*/
+/* Стили для темной темы */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --sv-rozov: #121212;
+        --rozovii: #7c3c3c;
+        --bordovii: #f8bbbb;
+        --sv-zel: #76b4a5;
+        --zel: #16640c;
+        --tem-zel: #0e4007;   
+
+        --teni: #000000;
+        --teni2: #000000;
+        --teni3: #000000;  
+
+        --teni_menu: #050101; 
+        --teni_menu_hover: #7c3c3c; 
+        --teni_a: #050101;
+        --teni_a_hover: #f8bbbb;
+
+        --text: #ffffff;
+        /*цвет текста*/
+        --fon: #000000;
+        /* Основные цвет фона для светлой темы */
+    --tem_finger: url('/sv_finger.png');
+    --sv_finger: url('/tem_finger.png');
+    }
+}
+
+/* плавная прокрутка наверх */
+html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    /* убрать синий фон при клике */
+    background-color: var(--fon);
+    transition: background-color 0.3s ease-in-out;
+}
+
+main {
+    /* background: #fefffe; */
+    /* цвет заднего фона */
+    /* -------------------- */
+    /* flex: 3 0 300px; */
+    max-width: 66%;
+    /* grow shrink basis */
+    /* Свойство flex-grow - Увеличение относительной ширины флекс элемента 
+Определить на сколько элемент может увеличиться по отношению к остальным флекс элементам в одном контейнере
+        доступно с помощью свойства flex-grow.
+        Свойство flex-shrink - Уменьшение относительной ширины флекс элемента
+      Свойство flex-basis позволит нам определить размер для флекс элемента, установленный по умолчанию
+        перед тем как пространства внутри флекс контейнера будет распределено между другими элементами. */
+    /* color: #333; */
+    padding: 0px 10px;
+    /* padding: 10px; */
+    background-color: var(--fon)
+}
+
+/*  */
+@media (max-width: 768px) {
+    main {
+        max-width: 100%;
+    }
+}
+
+/* из-за 404 чтобы не сужалось поле центральное */
+@media (min-width: 768px) {
+    main {
+        min-width: 66%;
+    }
+}
+
+aside {
+    max-width: 17%;
+}
+
+/* --------------- */
+
+* {
+    margin: 0;
+    color: var(--text);
+    user-select: none;
+    /* Определяет может ли пользователь выделить текст элемента. */
+    transition: background-color 0.3s ease-in-out;
+    font-family: 'Times New Roman', serif;
+}
+
+/* запретить выделение картинок*/
+img {
+    user-select: none;
+    -webkit-user-select: none;
+    /* Для Safari */
+    -moz-user-select: none;
+    /* Для Firefox */
+    -ms-user-select: none;
+    /* Для IE/Edge */
+}
+
+/* Отключение перетаскивания: HTML: Добавьте атрибут draggable="false" к тегу <img>. */
+
+h1 {
+    /* color: #7c3c3c; */
+    color: var(--bordovii);
+    font-size: 30px;
+    text-align: center;
+    text-shadow: 1px 1px 4px var(--teni);
+    /* text-shadow: 1px 1px 4px #76b4a5; */
+    /* background-color: orange;  */
+}
+
+h2 {
+    /* color: #7c3c3c; */
+    color: var(--bordovii);
+    font-size: 25px;
+    text-align: center;
+    text-shadow: 1px 1px 4px var(--teni);
+    /* text-shadow: 1px 1px 4px #76b4a5; */
+    /* background-color: orange;  */
+}
+
+h3 {
+    color: var(--bordovii);
+    font-size: 20px;
+    text-align: left;
+    padding: 20px;
+    font-weight: bold;
+}
+
+/* курсив в ссылках при наведении */
+a:hover i {
+    color: var(--rozovii);
+}
+
+ h1 i, h2 i {
+    color: var(--bordovii);
+    font-weight: bold;
+    /* жирный */
+}
+
+.zagolovok {
+    color: var(--bordovii);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.zagolovok i {
+    color: var(--bordovii);
+}
+
+/* user-select Определяет может ли пользователь выделить текст элемента. */
+/* font-weight Устанавливает насколько жирным будет выглядеть текст в элементе. */
+/* font-stretch 	Устанавливает узкое, нормальное или широкое начертание шрифта.  */
+/* font-style 	Задает стиль шрифта для элемента. */
+
+p {
+    /* color: #191970; */
+    /* цвет текста и обводок у рисунков */
+    /* padding: auto; */
+    text-align: justify;
+    /* задаём выравнивание текста по ширине */
+    text-indent: 40px;
+    /* задаём отступ для первой строки текстового блока 40px */
+    line-height: 1.5;
+    /* за междустрочный интервал (интерлиньяж) отвечает свойство line-height (высота строки). 
+  Чем выше значение этого свойства, тем больше промежуток между строками.  */
+}
+
+p,
+div {
+    font-size: 20px;
+    /* padding-top: 20px; */
+}
+
+ul, ol {
+    line-height: 1.5;
+    margin-left: -10px;
+    /* list-style-position: inside;  */
+}
+
+/* p::selection, b::selection, a::selection {  */
+::selection {
+    /* описание псевдоэлемента, который позволяет стилизовать выделенный пользователем текст */
+    background-color: var(--bordovii);
+    /* устанавливаем цвет заднего фона */
+    color: var(--rozovii);
+}
+
+/* p::-moz-selection {  */
+/* описание псевдоэлемента для браузера Firefox (дублируем стили) */
+/* background-color: orange;  */
+/* устанавливаем цвет заднего фона */
+/* text-shadow: -1px -1px 4px #fff;  */
+/* размещаем текстовую тень*/
+/* color: #000;  */
+/* устанавливаем цвет текста черный */
+/* }  */
+
+a, button {
+    font-family: 'Times New Roman', serif;
+    /* селектором типа выбираем все гиперссылки  */
+    text-decoration: none;
+    /* убираем декорирование текста */
+    cursor: pointer;
+}
+
+.main_a a {
+    padding: 5px;
+    text-decoration: underline;
+}
+
+.main_a a:hover {
+    background: var(--bordovii);
+    color: var(--rozovii);
+    text-shadow: 1px 1px 4px var(--teni_a_hover);
+}
+.main_a a::after {
+    content: ''; /* Пустой контент обязателен */
+    display: inline-block; /* или block, чтобы задать размеры */
+    width: 30px; /* Нужная ширина */
+    height: 20px; /* Нужная высота */
+    background-image: var(--tem_finger);
+    background-size: contain; /* Масштабирует картинку, сохраняя пропорции */
+    background-repeat: no-repeat;
+    vertical-align: middle; /* Опционально: выравнивание по вертикали */
+}
+.main_a a:hover::after  {
+    background-image: var(--sv_finger); 
+}
+
+/* линия */
+hr {
+    /* цвет линии */
+    color: var(--zel);
+    /* заливка */
+    background-color: var(--sv-zel);
+    /* высота */
+    height: 5px;
+    /* закругление */
+    border-radius: 100%;
+    /* Узкие концы */
+    width: 60%;
+    /* ширина */
+    margin: 20px auto;
+}
+
+/* изменяем маркер списка */
+.mul li {
+    list-style-image: url('img/mulberry_mini2.png');
+    /* указываем относительный путь к изображению */
+}
+
+.menu_otstup {
+    /* text-indent: 20px; */
+    padding-left: 20px;
+    /* задаём отступ для первой строки текстового блока 20px */
+}
+
+/* шелковица */
+.img1 {
+    width: 150px;
+    border: 2px solid var(--tem-zel);
+    border-radius: 20px;
+    transform: rotate(12deg);
+    /* поворот картинки */    
+    margin-left: 10px;
+    margin-right: 15px;
+    margin-bottom: 10px;
+    float: left;
+}
+
+/* рубра */
+.img2 {
+    max-width: calc(100% - 25px);  
+    max-height: 300px;
+    border: 2px solid var(--tem-zel);
+    border-radius: 20px;
+    margin-left: 10px;
+    margin-right: 15px;
+    margin-bottom: 10px;
+    float: left;
+}
+
+/* шелковица */
+/* картинка справа */
+.img3 {
+    max-width: calc(100% - 25px) ;  
+    max-height: 500px;
+    border: 2px solid var(--tem-zel);
+    border-radius: 20px;
+    margin-left: 10px;
+    margin-right: 15px;
+    margin-bottom: 10px;
+    float: right;
+}
+
+/* главная */
+.img4 {
+    max-width: calc(100% - 25px) ;  
+    max-height: 300px;
+    border: 2px solid var(--tem-zel);
+    border-radius: 20px;
+    margin-left: 10px;
+    margin-right: 15px;
+    margin-bottom: 10px;
+    float: right;
+}
+
+/* всё что ниже относится к верстке по флексбокс */
+header {
+    height: 49px;
+    /* минимальная высота для переноса при маленьком окне */
+    background-color: var(--rozovii);
+}
+
+/*контейнер*/
+.conteiner {
+    display: flex;
+    /* элемент отображается как блочный флекс контейнер */
+    /* height: calc(100vh - 200px); */
+    min-height: calc(100dvh - 98px);
+    /* высчитываем минимальную высоту */
+    /* background-color: #fafffd;  */
+    /*убрала задний фон основного контейнера!!*/
+}
+
+/* ---------------------------- */
+/* БОКОВЫЕ ПАНЕЛИ */
+aside {
+    /* padding-top: 20px; */
+    flex: 1;
+    /* указываем на сколько элемент может увеличиться по отношению к остальным флекс элементам (flex-grow) */
+    /* background: #fff3f3; */
+    background: var(--sv-rozov);
+}
+
+
+/* убирает боковые панели */
+@media (max-width: 768px) {
+    aside {
+        display: none;
+    }
+}
+
+/* убирает верхнюю панель меню1 */
+/* @media (max-width: 768px) {
+    .navbar
+     {
+        display: none;
+    }
+} */
+
+/* убирает верхнюю панель меню2 */
+@media (max-width: 768px) {
+    .navbar2 *
+     {
+        display: none;
+    }
+}
+
+/* убирает кастомный список */
+@media (min-width: 768px) {
+    .dropdown
+     {
+        display: none;
+    }
+}
+
+/*контейнер для фото*/
+.cont_foto {
+    display: flex;
+    /* justify-content: space-around;  */
+    /* флекс элементы равномерно распределяются по всей строке */
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.cont_foto > img {
+    /* max-width: 300px; */
+    max-width: calc(100% - 25px) ;  
+    max-height: 400px;
+
+    object-fit: cover;
+    border: 2px solid var(--tem-zel);
+    border-radius: 20px;
+    margin-left: 10px;
+    margin-right: 15px;
+    margin-bottom: 10px;
+    float: left;
+}
+
+/* Отступ выше якоря */
+.anchor_target {
+  scroll-margin-top: 70px; 
+}
+
+/* скрытый текст */
+/* Стилизация заголовка списка */
+main details summary {
+  cursor: pointer;
+  list-style: none;
+  /* Скрывает стандартный маркер */
+}
+
+main summary:hover {
+    background: var(--rozovii);
+    color: var(--bordovii);
+    /* text-shadow: 1px 1px 4px var(--teni_a_hover); */
+}
+
+/* Добавление кастомного маркера (стрелочки) */
+main details summary::before {
+  /* .menu_lev details summary::after { */
+  /* content: '▶ '; */
+  content: '▸ ';
+  display: inline-block;
+  transition: transform 0.3s;
+}
+
+/* CSS details[open]: Стилизует список только тогда, когда он открыт.  */
+/* Поворот стрелочки при раскрытии */
+main details[open] summary::before {
+  /* .menu_lev details[open] summary::after { */
+  transform: rotate(90deg);
+}
+
+/* Стилизация самого списка */
+/* main details ul {
+  margin-left: -30px;
+  list-style-type: none;
+} */
+
+/* main details summary {
+  margin-left: -10px;
+    padding-bottom: 3px;
+} */
+
+/* main details {
+   padding-bottom: 5px;
+} */
+ /* скрытый текст конец*/
+
